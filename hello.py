@@ -1,3 +1,4 @@
-name = input("What's your name? ")
-print(")
-print(name)
+
+name = input("What's your name?").strip().title()
+
+print(f"hello, {name}")
