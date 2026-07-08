@@ -5,8 +5,8 @@ while True:
         x = int(x)
         y = int(y)
 
-        if x > y:
-            continue
+        if x < 0 or x > y:
+            raise ValueError
 
         percentage = round((x / y) * 100)
 
