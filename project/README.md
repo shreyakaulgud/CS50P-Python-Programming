@@ -1,10 +1,10 @@
 # Fridge Rescue
 
-#### Video Demo: <YOUR VIDEO URL HERE>
+#### Video Demo: https://youtu.be/L5V6hKigJjo
 
 #### Description:
 
-Fridge Rescue is a command-line Python application that helps users decide what they can cook using ingredients already available in their kitchen. The aim of this project is to make meal planning easier and reduce unnecessary food waste. Instead of searching for a recipe first and then buying many new ingredients, the user can enter ingredients they already have and receive meal suggestions.
+Fridge Rescue is a Python program that helps users decide what they can cook using ingredients already available in their kitchen. The aim of this project is to make meal planning easier and reduce unnecessary food waste. Instead of searching for a recipe first and then buying many new ingredients, the user can enter ingredients they already have and receive meal suggestions.
 
 The application presents a menu with five choices: add an ingredient, remove an ingredient, view saved ingredients, suggest meals, and quit the program. The user can add any ingredient to the fridge list. When an ingredient is entered, the program removes extra spaces and changes the name to lowercase. This means that “Eggs”, “eggs”, and “ eggs ” are all treated as the same ingredient. The program also prevents duplicate ingredients from being added.
 
