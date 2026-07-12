@@ -29,7 +29,7 @@ def main():
     ingredients = load_ingredients(DATA_FILE)
 
     while True:
-        print("\n--- Fridge Rescue: World Kitchen Edition ---")
+        print("\n--- Fridge Rescue ---")
         print("1. Add ingredient")
         print("2. Remove ingredient")
         print("3. View ingredients")
