@@ -50,29 +50,29 @@ This repository contains my coursework, problem sets, exercises, and final proje
 
 \## Repository Structure
 
-CS50P-Python-Programming/
+CS50P-Python-Programming
 
 
 
-├── Week0 - Functions
-
-├── Week1 - Conditionals
-
-├── Week2 - Loops
-
-├── Week3 - Exceptions
-
-├── Week4 - Libraries
-
-├── Week5 - Unit Tests
-
-├── Week6 - File IO
-
-│
-
-└── Final Project
+\## Repository Structure
 
 
+
+\- Week0 - Functions
+
+\- Week1 - Conditionals
+
+\- Week2 - Loops
+
+\- Week3 - Exceptions
+
+\- Week4 - Libraries
+
+\- Week5 - Unit Tests
+
+\- Week6 - File IO
+
+\- Final Project
 
 
 
